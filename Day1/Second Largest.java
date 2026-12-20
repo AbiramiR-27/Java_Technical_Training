@@ -1,3 +1,7 @@
+//Second Largest
+//Three numbers A, B and C are the inputs. Write a program to find second largest among them.
+//Note: Duplicates are handled naturally — if two numbers are equal and largest, the second largest is that same value (as in the median definition).
+
 import java.util.*;
 
 class Codechef {
